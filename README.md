@@ -1,0 +1,2 @@
+# HOUSEIKAI_hinata-scoreing
+ひなた検定レベル2の自動採点プログラミング
